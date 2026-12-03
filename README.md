@@ -15,11 +15,23 @@ B.Tech CSE @ Lovely Professional University · 2028
 ## About
 
 I build complete systems: the backend, the data model, the AI layer and the interface people use.
-Recently that meant an autonomous IPO platform, an AI career coach, and fixing Windows CI for an open-source Electron app.
+Recently that meant an IPO scoring and capital-allocation platform, an AI career coach, and 36 merged PRs to StashBase, an open-source Electron desktop app.
 
+- **41 merged open-source PRs** across 5 projects, including StashBase (36) and HackerRank's hiring-agent
 - Selected for **Amazon ML Summer School '26**, top 2% of 1.4L+ applicants
 - **Google Big Code '26**, top 1500 nationally after 2 rounds
-- **10+ merged open-source PRs**, including HackerRank's hiring-agent and StashBase
+
+---
+
+## Open Source
+
+| Project | Merged PRs | What I did |
+|---|---|---|
+| [**StashBase**](https://github.com/liliu-z/stashbase/pulls?q=is%3Apr+author%3Aravi-yadav-23+is%3Amerged) (Electron desktop app) | 36 | Windows support (paths with spaces, `.cmd` shim quoting, Explorer, invalid and system file names, `pnpm dev`); CI fixes, including 370 Electron tests that Windows CI had been silently skipping; document tabs (right-click menu, middle-click close, overflow list, Ctrl+Tab and Ctrl+1–9 switching); agent chat (switch model between turns, agent shown in history) |
+| [**HackerRank** hiring-agent](https://github.com/interviewstreet/hiring-agent/pull/200) | 1 | Gemini rate-limit retries with exponential backoff, the API's retry hint and jitter |
+| [**Rajniti**](https://github.com/imsks/Rajniti/pulls?q=is%3Apr+author%3Aravi-yadav-23+is%3Amerged) | 2 | Slug endpoints for every politician page; hero button fix |
+| [**Sugar Labs**](https://github.com/sugarlabs/www-v2/pull/842) | 1 | Pagination scrolls to the articles instead of the page top, with responsive offsets |
+| [**The Boring Education**](https://github.com/The-Boring-Education/TBE-Web/pull/943) | 1 | Hover-based navbar dropdown navigation |
 
 ---
 
@@ -27,12 +39,12 @@ Recently that meant an autonomous IPO platform, an AI career coach, and fixing W
 
 | Project | Stack | Links |
 |---|---|---|
-| **Kapitl**: automates IPO research, capital allocation and bidding across 10+ demat accounts, with multi-agent AI research and a MILP optimizer | FastAPI · Next.js · PostgreSQL · Redis · Celery · Claude · Angel One SmartAPI | [Live](https://kapital-gamma-nine.vercel.app) · [GitHub](https://github.com/ravi-yadav-23/IPO-Invest-Ai) · [Case study](https://ravi-yadav-portfolio.vercel.app/projects/kapitl) |
+| **Kapitl**: scores Indian IPOs for listing-day gain from offer documents and market data, and splits family demat capital across SEBI categories with a MILP optimizer | FastAPI · Next.js · PostgreSQL · PuLP · Groq · Gemini · GitHub Actions | [Live](https://kapital-gamma-nine.vercel.app) · [GitHub](https://github.com/ravi-yadav-23/Kapital) · [Case study](https://ravi-yadav-portfolio.vercel.app/projects/kapitl) |
 | **Jadui Placement**: AI career coach with voice mock interviews, resume feedback and a 4-axis readiness score | Next.js · FastAPI · Supabase · Gemini · Groq · Vapi | [Live](https://jadui-placement.vercel.app) · [GitHub](https://github.com/ravi-yadav-23/Jadui-placement) · [Case study](https://ravi-yadav-portfolio.vercel.app/projects/jadui-placement) |
 | **Centralized Delivery System**: multithreaded C++17 engine that batches deliveries across platforms using Dijkstra and constrained TSP | C++17 · cpp-httplib · React · Zustand | [GitHub](https://github.com/ravi-yadav-23/Centralized-Delivery-System) · [Case study](https://ravi-yadav-portfolio.vercel.app/projects/centralized-delivery-system) |
 | **PROTECTOS**: encrypted file vault with AES-256-GCM, magic-byte malware scanning, burn-on-read links and 2FA | FastAPI · React · TypeScript · SQLModel · Three.js | [Live](https://secure-file-management-theta.vercel.app) · [GitHub](https://github.com/ravi-yadav-23/Secure-File-Management) · [Case study](https://ravi-yadav-portfolio.vercel.app/projects/protectos) |
-| **Hybrid Evolutionary ML**: explainable breast cancer diagnosis with genetic-algorithm feature selection (98.53% fitness) and SHAP | Python · TensorFlow · Scikit-Learn · SHAP · Streamlit | [Live](https://ml-optimization-project.streamlit.app) · [GitHub](https://github.com/ravi-yadav-23/ML-Optimization-project) |
-| **RAG Agentic Q&A**: hybrid BM25 + semantic search, cross-encoder reranker, multi-format ingestion | Python · FastAPI · ChromaDB · Gemini · Playwright | [GitHub](https://github.com/ravi-yadav-23/RAG-RMS) |
+| **Hybrid Evolutionary ML**: explainable breast cancer diagnosis; a self-adaptive genetic algorithm picks 11 features for a DNN (98.53% fitness), with SHAP explanations | Python · TensorFlow · Scikit-Learn · SHAP · Streamlit | [Live](https://ml-optimization-project.streamlit.app) · [GitHub](https://github.com/ravi-yadav-23/SAGA-DNN-ML) |
+| **RAG Agentic Q&A**: hybrid BM25 + semantic search, cross-encoder reranker, multi-format ingestion | Python · FastAPI · ChromaDB · Gemini · Playwright | Private repo |
 
 ---
 
@@ -46,12 +58,6 @@ Event pages, registration flows and the admin interface for a platform with 10,0
 
 ---
 
-## Open Source
-
-Merged PRs to [HackerRank hiring-agent](https://github.com/interviewstreet/hiring-agent/pull/200) (Gemini rate-limit retries with exponential backoff), [StashBase](https://github.com/liliu-z/stashbase/pulls?q=is%3Apr+author%3Aravi-yadav-23+is%3Amerged) (9 PRs: Windows build and CI fixes, re-enabled 370 silently skipped tests), [Sugar Labs](https://github.com/sugarlabs/www-v2/pull/842), [Rajniti](https://github.com/imsks/Rajniti/pull/160) and [The Boring Education](https://github.com/The-Boring-Education/TBE-Web/pull/12).
-
----
-
 ## Stack
 
 **Languages**: Python · TypeScript · JavaScript · C++ · SQL <br>
@@ -59,7 +65,7 @@ Merged PRs to [HackerRank hiring-agent](https://github.com/interviewstreet/hirin
 **Backend**: FastAPI · Node.js · Express · Celery · REST APIs <br>
 **AI / ML**: Gemini · Groq · Claude · RAG · TensorFlow · Scikit-Learn · SHAP <br>
 **Databases**: PostgreSQL · Redis · MySQL · MongoDB · Supabase <br>
-**Tools**: Git · Docker · Linux · Playwright · Vercel · Render <br>
+**Tools**: Git · GitHub Actions · Docker · Linux · Playwright · Vercel · Render <br>
 
 ---
 
